@@ -1,0 +1,28 @@
+# ---- Keil MDK 编译输出 ----
+**/MDK-ARM/08-10_02_PWM_BreathingLED/
+**/MDK-ARM/Objects/
+**/MDK-ARM/Listings/
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.sct
+*.htm
+*.build_log.htm
+*.uvguix.*
+
+# ---- 日志与临时文件 ----
+*.log
+*.bak
+*~
+
+# ---- 系统文件 ----
+Thumbs.db
+desktop.ini
+.DS_Store
