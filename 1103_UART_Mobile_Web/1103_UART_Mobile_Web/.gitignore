@@ -1,0 +1,9 @@
+# Keil 编译输出
+**/MDK-ARM/SmartEnvWeb/
+*.uvguix.*
+*.lst
+*.log
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,8 @@
+{
+  "port": "auto",
+  "baud": 115200,
+  "http": 8765,
+  "fallback": 8766,
+  "debug_port": 9000,
+  "open": true
+}
